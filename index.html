@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>History Timeline</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" />
+    <link rel="stylesheet" href="/history-timeline/style-b934ef55fd346077.css" integrity="sha384-Crgxj9uUmcSSAPX1TPMUzcERXfRTf2Txn7c/VC5P81APLWvdK77bWPdlVNhwQjiC"/>
+    
+    
+<script type="module">
+import init, * as bindings from '/history-timeline/history-timeline-web-8ee672b120187e36.js';
+const wasm = await init({ module_or_path: '/history-timeline/history-timeline-web-8ee672b120187e36_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script>
+<link rel="modulepreload" href="/history-timeline/history-timeline-web-8ee672b120187e36.js" crossorigin="anonymous" integrity="sha384-8gGVMxAd02czjeGHh9RTLHjYxLpZsAC/H4+9X6hI9lA02/ApJT7C+jSDerTv/kzC"><link rel="preload" href="/history-timeline/history-timeline-web-8ee672b120187e36_bg.wasm" crossorigin="anonymous" integrity="sha384-kNagf2a6M/1f6A8h4U5W0tg14dkGTwPsxGdIfpbymGXbVhrDu3BrQ0PG/2s2lwIK" as="fetch" type="application/wasm"></head>
+<body></body>
+</html>
